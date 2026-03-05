@@ -17,7 +17,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 glass border-b border-border/30">
       <div className="container flex items-center justify-between h-16">
         <a href="#" className="font-heading font-bold text-xl tracking-tight">
-          <span className="gradient-text">Dev</span>Flow
+          Soft<span className="gradient-text">Jol</span>
         </a>
 
         {/* Desktop */}
