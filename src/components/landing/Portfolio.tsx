@@ -1,24 +1,29 @@
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import logoJumush from "@/assets/logo-jumush.png";
+import logoIot from "@/assets/logo-iot.png";
+import logoFreelance from "@/assets/logo-freelance.png";
 
 const projects = [
   {
-    title: "FinTech Dashboard",
-    category: "Веб-платформа",
-    desc: "Аналитическая платформа для финансовой компании с real-time данными и кастомными дэшбордами.",
+    title: "Jumush",
+    category: "Мобильная платформа",
+    desc: "Мобильное приложение для поиска работы и подбора персонала с удобным интерфейсом и умными фильтрами.",
     color: "from-primary/20 to-primary/5",
+    logo: logoJumush,
   },
   {
-    title: "HealthCare App",
-    category: "Мобильное приложение",
-    desc: "Кроссплатформенное приложение для телемедицины с видеозвонками и электронными рецептами.",
+    title: "Smart Monitor",
+    category: "IoT-система",
+    desc: "Умная система мониторинга промышленного оборудования в реальном времени с предиктивной аналитикой.",
     color: "from-blue-500/20 to-blue-500/5",
+    logo: logoIot,
   },
   {
-    title: "SmartFactory IoT",
-    category: "IoT-платформа",
-    desc: "Система мониторинга промышленного оборудования с 500+ датчиков и предиктивной аналитикой.",
+    title: "FreelanceHub",
+    category: "Веб-приложение",
+    desc: "Веб-платформа для поиска фриланс-услуг с системой рейтингов, портфолио и безопасных сделок.",
     color: "from-amber-500/20 to-amber-500/5",
+    logo: logoFreelance,
   },
 ];
 
@@ -48,7 +53,7 @@ const Portfolio = () => (
             className="glass rounded-xl overflow-hidden group hover:-translate-y-1 transition-all"
           >
             <div className={`h-40 bg-gradient-to-br ${p.color} flex items-center justify-center`}>
-              <ExternalLink className="text-foreground/20 group-hover:text-foreground/40 transition-colors" size={40} />
+              <img src={p.logo} alt={p.title} className="w-20 h-20 object-contain rounded-lg group-hover:scale-110 transition-transform" />
             </div>
             <div className="p-6">
               <span className="text-xs text-primary font-medium uppercase tracking-wider">{p.category}</span>

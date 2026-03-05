@@ -85,21 +85,21 @@ const Contacts = () => {
               <Mail className="text-primary mt-1" size={20} />
               <div>
                 <div className="font-medium">Email</div>
-                <div className="text-sm text-muted-foreground">hello@devflow.io</div>
+                <div className="text-sm text-muted-foreground">softjol.tech@gmail.com</div>
               </div>
             </div>
             <div className="flex items-start gap-4">
               <Phone className="text-primary mt-1" size={20} />
               <div>
                 <div className="font-medium">Телефон</div>
-                <div className="text-sm text-muted-foreground">+7 (999) 123-45-67</div>
+                <div className="text-sm text-muted-foreground">+996 777 380 432</div>
               </div>
             </div>
             <div className="flex items-start gap-4">
               <MapPin className="text-primary mt-1" size={20} />
               <div>
                 <div className="font-medium">Офис</div>
-                <div className="text-sm text-muted-foreground">Москва, ул. Примерная, 42</div>
+                <div className="text-sm text-muted-foreground">Бишкек, Кыргызстан</div>
               </div>
             </div>
           </motion.div>

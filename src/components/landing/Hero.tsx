@@ -27,6 +27,7 @@ const Hero = () => (
           Создаём цифровые <br />
           <span className="gradient-text">продукты</span> для бизнеса
         </h1>
+
         <p className="text-lg text-muted-foreground max-w-xl mb-8">
           Разрабатываем сайты, мобильные приложения, IoT-решения и&nbsp;сложные корпоративные системы. От идеи до&nbsp;продакшена&nbsp;— быстро, надёжно, под ключ.
         </p>
